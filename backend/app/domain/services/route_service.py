@@ -5,8 +5,8 @@ from ..logic.two_opt import twoOpt, total_distance
 
 def optimize_route(locations):
    
-    if not locations or len(locations) < 1:
-        raise ValueError("At least one location is required")
+    if not locations or len(locations) < 3:
+        raise ValueError("La lista de ubicaciones no puede estar vacía y debe contener al menos tres ubicaciones.")
 
     dist_matrix = distance_matrix(locations)
 
