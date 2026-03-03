@@ -56,5 +56,5 @@ def optimize(request: OptimizeRequest):
     except Exception as e:
         import traceback
         error_msg = f"{type(e).__name__}: {str(e)}\n{traceback.format_exc()}"
-        print(f"❌ Error en optimización: {error_msg}")
+        print(f" Error en optimización: {error_msg}")
         raise HTTPException(status_code=400, detail=error_msg)
