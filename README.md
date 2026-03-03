@@ -60,7 +60,7 @@ Arquitectura organizada por dominio, separando lógica algorítmica, modelos y c
 ## ⚙️ Ejecución Local
 
 ```bash
-git clone https://github.com/tuusuario/route-optimizer.git
+git clone https://github.com/0seg/route-optimizer.git
 cd route-optimizer/backend
 pip install -r requirements.txt
 uvicorn app.main:app --reload
